@@ -19,7 +19,7 @@ Cloud engineer with a background in IT operations. I design and ship internal pl
 ### Selected work
 
 - **Helpdesk AI agent**: *TypeScript, Teams, Claude API, AKS, PostgreSQL*\
-  Designed and shipped an agent that captures how IT tickets were resolved and turns them into a reusable solutions library. Every post is approved by a person; secrets are scrubbed before the model sees any text; kill switch and append-only audit log. In production.
+  Designed and shipped a set of agents for IT support. One captures how tickets were resolved and turns them into a reusable solutions library, one takes employees' requests in Teams and asks their manager, and a worker carries out simple access changes after people have approved them. Administrators can set it up by chatting with it. Secrets are scrubbed before the model sees any text; kill switch and append-only audit log. In production.
 - **Cloud cost analytics**: *Python, FastAPI, Azure Cost Management, AWS Cost Explorer, PostgreSQL*\
   Rebuilt cost reporting into six views that reconcile with the provider's billing, with month-over-month anomaly detection, reservation savings, streamed utilization scans and stored month history.
 - **Incident assistant**: *Python, Kubernetes, Azure CLI*\
